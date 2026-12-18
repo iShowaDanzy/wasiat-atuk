@@ -98,3 +98,7 @@ Flat magenta (#FF00FF) or green backgrounds are removed automatically; sheets ar
   - Keropok lekor stall by the beach (Kak Yah rolling, pot of boiling water); otak-otak Muar on a charcoal grill in coconut leaf (colour shows raw → charred → burnt).
   - Candat sotong at night under green lamps; Pulau Redang reef with green turtles, soft coral, sea fan, clownfish, plastic litter.
 - State fit: Pahang no longer uses the hornbill (Sarawak's symbol). Bridge animals are now Tenuk (Malayan tapir), Lotong and Kuang Raya (great argus), the riddle pantun opens with "Lotong bergayut", and Pakcik Misteri looks for a tapir. Melaka's kuih is now Onde-Onde Gula Melaka. Joke decoy ingredients replaced with plausible local ones.
+
+## Live link
+
+https://ishowadanzy.github.io/wasiat-atuk/ (GitHub Pages, `gh-pages` branch, not indexed by search engines). To update it, run `npm run deploy`.
