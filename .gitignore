@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+artifacts/
+*.log
+.DS_Store
+
+# original character art (164 MB); the game uses the processed PNGs in public/characters
+art/characters_src/
